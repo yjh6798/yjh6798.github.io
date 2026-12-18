@@ -146,17 +146,17 @@ nav_order: 4
 
 /* DOI and other buttons */
 .publications ol.bibliography .links .btn {
-  padding: 0.08rem 0.42rem !important;
-  font-size: 0.62rem !important;
-  line-height: 1.15 !important;
+  padding: 0.18rem 0.6rem !important;
+  font-size: 0.78rem !important;
+  line-height: 1.3 !important;
   font-weight: 500 !important;
-  border: 1px solid #aaa !important;
-  border-radius: 2px !important;
+  border: 1px solid #999 !important;
+  border-radius: 3px !important;
   color: #333 !important;
   background: transparent !important;
   box-shadow: none !important;
   text-transform: uppercase !important;
-  letter-spacing: 0.02em !important;
+  letter-spacing: 0.03em !important;
 }
 
 /* Button hover */
@@ -174,12 +174,19 @@ nav_order: 4
   }
 
   .publications ol.bibliography > li::before {
-    flex-basis: 24px;
-    width: 24px;
-    font-size: 1rem;
+    flex-basis: 24px !important;
+    width: 24px !important;
+    font-size: 1rem !important;
+  }
+
+  /* DOI button - mobile */
+  .publications ol.bibliography .links .btn {
+    padding: 0.32rem 0.75rem !important;
+    font-size: 0.82rem !important;
+    min-height: 32px !important;
   }
 }
-
+  
 /* ========================================
    DARK MODE COMPATIBILITY
    ======================================== */
