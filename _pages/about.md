@@ -208,14 +208,14 @@ body.dark .profile-caption .profile-dept a {
 
 </style>
 
-I am a postdoctoral researcher in the Department of Medical Engineering at the California Institute of Technology, working in Prof. Wei Gao's lab.
+I am a postdoctoral scholar in the Department of Medical Engineering at the California Institute of Technology, working in Prof. Wei Gao's lab.
 
-My research focuses on active and intelligent medical systems for precision medicine, with an emphasis on medical micro/nanorobotics, in vivo biofabrication, and nanomedicine. I develop micro/nanorobotic and nanomaterial systems that interact with complex biological environments to improve therapeutic delivery and localized intervention.
+My research focuses on engineering active and intelligent medical systems for precision medicine, with an emphasis on medical micro/nanorobotics, in vivo biofabrication, and nanomedicine. I am particularly interested in how engineered materials and systems can actively interact with complex biological environments to perform precise therapeutic functions.
 
-Current work includes medical micro/nanorobots designed to address biological and structural barriers that limit the transport and localization of therapeutics. I am also interested in responsive nanomaterials and biointerfaces that respond to local physiological conditions to improve therapeutic precision.
+I develop medical micro- and nanorobots that harness physical and chemical mechanisms to overcome biological barriers and enable controlled transport and localized delivery of therapeutics. I also engineer responsive nanomaterials and biointerfaces to modulate cellular interactions and biological responses.
 
-In parallel, I develop imaging-guided in vivo biofabrication approaches, including acoustic printing, for the formation of functional biomaterials within living tissues. This work aims to enable minimally invasive fabrication in complex and dynamic tissue environments.
+In parallel, I explore imaging-guided in vivo biofabrication, including acoustic printing, to construct functional biomaterials directly within living tissues. This work aims to establish minimally invasive approaches for creating functional interfaces in complex and dynamic tissue environments.
 
-My long-term goal is to translate these technologies into practical medical platforms for precise and minimally invasive treatment.
+My long-term goal is to integrate these technologies into clinically translatable platforms for precise, personalized, and minimally invasive medical interventions.
 
 Further details on my research and academic background are available in my [publications](/publications/) and [CV](/assets/pdf/Jounghyun_Yoo_CV.pdf).
