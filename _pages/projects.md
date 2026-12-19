@@ -166,7 +166,7 @@ body.dark .research-section h2 {
 
 <div class="research-intro">
 
-<p>I combine materials science, robotics, and biomedical engineering to develop minimally invasive technologies for precision medicine. I study how to guide therapeutics across biological barriers, build functional structures directly inside the body, and tailor material surfaces to control interactions with cells and tissues.</p>
+<p>My research brings together materials science, robotics, and biomedical engineering to develop minimally invasive approaches to precision medicine. Across these fields, I study how to guide therapeutics through the body, build functional structures directly on or within tissues, and design materials that influence how cells respond to their surroundings.</p>
 
 </div>
 
@@ -174,7 +174,7 @@ body.dark .research-section h2 {
 
 <h2>Medical Micro/Nanorobots</h2>
 
-<p>I develop micro- and nanorobots that use external energy or local biochemical cues to move through biological environments. By combining active propulsion with molecular targeting, I study how these robots can cross barriers such as the blood–brain barrier and deliver therapeutics to specific sites. I am also exploring how microrobots can apply localized mechanical forces to probe and influence cell behavior.</p>
+<p>I develop micro- and nanorobots that harness external energy or local biochemical cues to move through biological environments. A central question is how active propulsion and molecular targeting can work together to help these robots cross barriers such as the blood–brain barrier and deliver therapeutics to specific sites. Beyond drug delivery, my work explores how localized mechanical forces applied by microrobots can influence cell behavior.</p>
 
 <div class="robot-figures">
   <figure>
@@ -199,7 +199,7 @@ body.dark .research-section h2 {
 
 <h2>In Vivo Biofabrication</h2>
 
-<p>I develop minimally invasive methods for fabricating functional biomaterials and devices directly within the body. I combine responsive bioinks with biomedical imaging and external energy sources such as focused ultrasound to control where and when materials form. A central challenge is to create structures that conform to irregular, moving tissue surfaces and remain attached and functional over time. My long-term goal is to fabricate patches for tissue repair, depots for sustained local therapy, and implantable bioelectronic sensors for continuous physiological monitoring.</p>
+<p>Fabricating biomaterials and devices directly inside the body requires precise control over where and when materials form. My work combines responsive bioinks, biomedical imaging, and external energy sources such as focused ultrasound to achieve this control. A key challenge is to create structures that conform to irregular tissue surfaces and remain attached and functional as tissues move. My long-term goal is to develop patches for tissue repair, drug depots for sustained local therapy, and implantable bioelectronic sensors for continuous physiological monitoring.</p>
 
 </div>
 
@@ -207,7 +207,7 @@ body.dark .research-section h2 {
 
 <h2>Nanomedicine and Biointerfaces</h2>
 
-<p>I engineer nanomaterials and biointerfaces by tailoring their composition, morphology, surface chemistry, and biodegradability. I investigate how these properties govern molecular recognition and how cells adhere to and respond to material surfaces. My goal is to translate these relationships into design principles for molecular imaging, biosensing, and precision therapeutics.</p>
+<p>How do cells recognize and respond to engineered materials? I investigate how the composition, morphology, surface chemistry, and biodegradability of nanomaterials influence molecular recognition, cell adhesion, and signaling. These relationships guide the design of materials for molecular imaging, biosensing, and precision therapeutics.</p>
 
 </div>
 
