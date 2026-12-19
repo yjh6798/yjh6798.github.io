@@ -166,7 +166,7 @@ body.dark .research-section h2 {
 
 <div class="research-intro">
 
-<p>My research focuses on developing active and intelligent medical systems that can navigate complex biological environments, respond to local physiological conditions, and perform therapeutic functions inside the body. Across medical micro/nanorobotics, in vivo biofabrication, and nanomedicine, I seek to control how engineered materials are transported, localized, and activated within biological systems. The long-term goal is to advance these technologies toward clinical translation for precise, minimally invasive, and patient-specific therapeutic intervention.</p>
+<p>My research focuses on engineering micro- and nanoscale systems that actively interact with biological environments for precision medicine. By integrating materials science, robotics, and biomedical engineering, I seek to control how therapeutic systems move, assemble, and function within the body. My long-term goal is to develop minimally invasive technologies that enable spatially and temporally controlled interventions at the cellular, tissue, and organ levels.</p>
 
 </div>
 
@@ -174,13 +174,13 @@ body.dark .research-section h2 {
 
 <h2>Medical Micro/Nanorobots</h2>
 
-<p>Medical micro- and nanorobotic systems provide new approaches for active transport, targeted delivery, and minimally invasive therapy. A major challenge in this area is overcoming biological barriers that limit conventional drug delivery, including vascular barriers, dense tissue microenvironments, and restricted tissue interfaces. Responsive materials, physical actuation, molecular targeting, and imaging-guided evaluation can improve transport, localization, and therapeutic control within the body. My interest is in developing micro/nanorobotic systems that can navigate complex biological environments, respond to physiological conditions, and provide localized therapeutic functions.</p>
+<p>I develop micro- and nanorobotic systems that harness external energy and local biochemical cues to enable active transport, biological barrier crossing, and targeted therapeutic delivery. My research integrates responsive materials, propulsion mechanisms, and molecular targeting to precisely control how these systems navigate and interact with complex biological environments. I am particularly interested in expanding their capabilities beyond delivery to include localized mechanical stimulation and modulation of cellular behavior.</p>
 
 <div class="robot-figures">
   <figure>
     <img src="{{ '/assets/img/research/brainbot.webp' | relative_url }}" width="2048" height="1229" alt="BrainBot cutaway and transport across the blood-brain barrier">
     <figcaption>
-      <strong>BrainBot</strong>
+      <strong>Photothermally gated BrainBot</strong>
       <a href="https://doi.org/10.1126/scirobotics.aef1928"><em>Science Robotics</em> (2026)</a>
     </figcaption>
   </figure>
