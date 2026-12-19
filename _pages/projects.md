@@ -79,6 +79,44 @@ nav_order: 2
   border-radius: 4px;
 }
 
+.robot-figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.robot-figures figure,
+.robot-figures img {
+  margin: 0;
+}
+
+.robot-figures img {
+  aspect-ratio: 5 / 3;
+  object-fit: contain;
+  background: white;
+}
+
+.robot-figures figcaption {
+  margin-top: 0.6rem;
+  line-height: 1.5;
+  font-size: 1rem;
+  color: inherit;
+}
+
+.robot-figures a {
+  display: block;
+  font-size: 0.925rem;
+}
+
+@media (max-width: 759px) {
+  .robot-figures {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
 /* ========================================
    DARK MODE COMPATIBILITY
    ======================================== */
@@ -132,6 +170,23 @@ body.dark .research-section h2 {
 <h2>Medical Micro/Nanorobots</h2>
 
 <p>Medical micro- and nanorobotic systems provide new approaches for active transport, targeted delivery, and minimally invasive therapy. A major challenge in this area is overcoming biological barriers that limit conventional drug delivery, including vascular barriers, dense tissue microenvironments, and restricted tissue interfaces. Responsive materials, physical actuation, molecular targeting, and imaging-guided evaluation can improve transport, localization, and therapeutic control within the body. My interest is in developing micro/nanorobotic systems that can navigate complex biological environments, respond to physiological conditions, and provide localized therapeutic functions.</p>
+
+<div class="robot-figures">
+  <figure>
+    <img src="{{ '/assets/img/research/brainbot.webp' | relative_url }}" width="2048" height="1229" alt="BrainBot cutaway and transport across the blood-brain barrier">
+    <figcaption>
+      <strong>BrainBot</strong>
+      <a href="https://doi.org/10.1126/scirobotics.aef1928"><em>Science Robotics</em> (2026)</a>
+    </figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/research/ultrasound-microrobot.webp' | relative_url }}" width="2048" height="1227" alt="Ultrasound-driven motion and gas release from a hydrogel microrobot">
+    <figcaption>
+      <strong>Ultrasound-propelled microrobot</strong>
+      <a href="https://doi.org/10.1038/s41467-026-80084-9"><em>Nature Communications</em> (2026)</a>
+    </figcaption>
+  </figure>
+</div>
 
 </div>
 
