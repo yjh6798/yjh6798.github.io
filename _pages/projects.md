@@ -32,7 +32,7 @@ nav_order: 2
 
 /* Research overview paragraph */
 .research-intro {
-  max-width: 900px;
+  max-width: 100%;
   margin-bottom: 2.5rem;
 }
 
@@ -65,7 +65,7 @@ nav_order: 2
 .research-section p,
 .robot-figures {
   width: 100%;
-  max-width: 900px;
+  max-width: 100%;
 }
 
 .research-section p {
