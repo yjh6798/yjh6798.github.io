@@ -61,9 +61,14 @@ nav_order: 2
   max-width: 100%;
 }
 
-/* Body text */
-.research-section p {
+/* Keep the figures aligned with the text column. */
+.research-section p,
+.robot-figures {
+  width: 100%;
   max-width: 900px;
+}
+
+.research-section p {
   text-align: justify;
   margin-top: 0;
   margin-bottom: 0;
