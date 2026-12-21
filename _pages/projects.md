@@ -115,6 +115,16 @@ nav_order: 2
   font-size: 0.925rem;
 }
 
+.nano-figures img {
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 760px) {
+  .nano-figures {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 759px) {
   .robot-figures {
     grid-template-columns: 1fr;
@@ -208,6 +218,30 @@ body.dark .research-section h2 {
 <h2>Nanomedicine and Biointerfaces</h2>
 
 <p>The physicochemical properties of nanomaterials play a fundamental role in determining their interactions with biological systems. My research focuses on engineering functional nanomaterials and biointerfaces by tailoring their composition, morphology, surface chemistry, and biodegradability. I investigate how these material properties influence molecular recognition, cellular adhesion, intracellular transport, and biological signaling. Understanding these relationships provides a foundation for designing materials that selectively interact with biological targets and respond to physiological cues, with applications in molecular imaging, biosensing, and precision therapeutics.</p>
+
+<div class="robot-figures nano-figures">
+  <figure>
+    <img src="{{ '/assets/img/research/light-controlled-mechanosignaling.webp' | relative_url }}" width="2048" height="1536" loading="lazy" alt="Light-induced changes in ligand spacing and actin organization at the cell surface">
+    <figcaption>
+      <strong>Light-controlled mechanosignaling</strong>
+      <a href="https://doi.org/10.1016/j.bioactmat.2023.12.011"><em>Bioactive Materials</em> (2024)</a>
+    </figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/research/fc-binding-catalytic-nanobeads.webp' | relative_url }}" width="2048" height="1536" loading="lazy" alt="Antibody-coated nanobead swelling and releasing palladium to activate a fluorescent reporter">
+    <figcaption>
+      <strong>Fc-binding catalytic nanobeads</strong>
+      <a href="https://doi.org/10.1016/j.bios.2025.117463"><em>Biosensors and Bioelectronics</em> (2025)</a>
+    </figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/research/fusogenic-crispr-nanocarriers.webp' | relative_url }}" width="2048" height="1536" loading="lazy" alt="Lipid-coated porous silica carrier releasing CRISPR complexes through membrane fusion">
+    <figcaption>
+      <strong>Fusogenic CRISPR nanocarriers</strong>
+      <a href="https://doi.org/10.1002/smll.202511362"><em>Small</em> (2026)</a>
+    </figcaption>
+  </figure>
+</div>
 
 </div>
 
