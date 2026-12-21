@@ -126,6 +126,10 @@ nav_order: 2
 }
 
 @media (max-width: 759px) {
+  .nano-figures img {
+    aspect-ratio: auto;
+  }
+
   .robot-figures {
     grid-template-columns: 1fr;
     gap: 1.5rem;
@@ -221,7 +225,7 @@ body.dark .research-section h2 {
 
 <div class="robot-figures nano-figures">
   <figure>
-    <img src="{{ '/assets/img/research/light-controlled-mechanosignaling.webp' | relative_url }}" width="2048" height="1536" loading="lazy" alt="Light-induced changes in ligand spacing and actin organization at the cell surface">
+    <img src="{{ '/assets/img/research/light-controlled-mechanosignaling.webp' | relative_url }}?v=855713b5" width="2048" height="1160" loading="lazy" alt="Light-induced changes in ligand spacing and actin organization at the cell surface">
     <figcaption>
       <strong>Light-controlled mechanosignaling</strong>
       <a href="https://doi.org/10.1016/j.bioactmat.2023.12.011"><em>Bioactive Materials</em> (2024)</a>
@@ -230,7 +234,7 @@ body.dark .research-section h2 {
   <figure>
     <img src="{{ '/assets/img/research/fc-binding-catalytic-nanobeads.webp' | relative_url }}" width="2048" height="1536" loading="lazy" alt="Antibody-coated nanobead swelling and releasing palladium to activate a fluorescent reporter">
     <figcaption>
-      <strong>Fc-binding catalytic nanobeads</strong>
+      <strong>F<sub>c</sub>-binding catalytic nanobeads</strong>
       <a href="https://doi.org/10.1016/j.bios.2025.117463"><em>Biosensors and Bioelectronics</em> (2025)</a>
     </figcaption>
   </figure>
