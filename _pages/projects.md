@@ -119,7 +119,20 @@ nav_order: 2
   aspect-ratio: 4 / 3;
 }
 
+.biofab-figures img {
+  aspect-ratio: auto;
+}
+
+.biofab-figures figcaption > em {
+  display: block;
+  font-size: 0.925rem;
+}
+
 @media (min-width: 760px) {
+  .biofab-figures {
+    grid-template-columns: minmax(0, 877fr) minmax(0, 1536fr);
+  }
+
   .nano-figures {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -214,6 +227,23 @@ body.dark .research-section h2 {
 <h2>In Vivo Biofabrication</h2>
 
 <p>In vivo biofabrication enables the creation of functional biomaterials and devices directly within the body through minimally invasive approaches. My work integrates responsive bioinks, external energy sources such as focused ultrasound, and biomedical imaging to achieve precise spatial and temporal control over material formation. A particular focus is on engineering structures that conform to irregular and moving tissue surfaces while maintaining stable adhesion and long-term functionality. My long-term goal is to develop patches for tissue repair, drug depots for sustained local therapy, and implantable bioelectronic sensors for continuous physiological monitoring.</p>
+
+<div class="robot-figures biofab-figures">
+  <figure>
+    <img src="{{ '/assets/img/research/deep-tissue-sound-printing.webp' | relative_url }}" width="2048" height="1536" loading="lazy" alt="Focused ultrasound patterns a hydrogel beneath tissue by triggering calcium release and polymer crosslinking.">
+    <figcaption>
+      <strong>Deep tissue sound printing</strong>
+      <a href="https://doi.org/10.1126/science.adt0293"><em>Science</em> (2025)</a>
+    </figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/research/dynamic-tissue-biointerfaces.webp' | relative_url }}" width="2048" height="877" loading="lazy" alt="Concept for monitoring tissue motion with a conformal magnetic hydrogel pattern and a noncontact sensor.">
+    <figcaption>
+      <strong>Functional biointerfaces on dynamic tissues</strong>
+      <em>Research direction</em>
+    </figcaption>
+  </figure>
+</div>
 
 </div>
 
